@@ -13,6 +13,7 @@ I make small games and tools that run themselves, from Poland.
 
 - **Building:** [Waggle](https://waggle.quest), a daily geography puzzle with a new one every day
 - **In the hangar:** [Skystamp](https://github.com/KubaFracek/skystamp-game), a cozy flying game made in Unity
+- **Also live:** [Celuj w mainstream](https://wmainstream.pl), a daily Polish quiz where the majority wins
 - **Side quests:** bots that wake up on a schedule and do the boring work for me
 
 <br>
@@ -49,6 +50,20 @@ A cozy little plane and the whole planet below it. Fly low over **206 countries*
 <p align="center"><img src="assets/skystamp-passport.png" width="100%" alt="The passport: your trail on the globe, country stamps and awards"></p>
 
 <sub>Unity 2022.3 · C# · a day and night cycle with weather and auroras · terrain from real map data (Natural Earth, GEBCO) · models built with Blender scripts</sub>
+
+<br>
+
+## <img src="assets/icons/kayak.svg" height="28" align="top"> Celuj w mainstream
+
+<p align="center"><a href="https://wmainstream.pl"><img src="assets/wmainstream.gif" width="100%" alt="Celuj w mainstream: kayaks on the Vistula in Warsaw at golden hour"></a></p>
+
+**A daily quiz in Polish where the most popular answer wins.** There are 8 questions a day, the same for everyone, with 20 seconds each. You don't score for the right answer: you score for the one most people gave.
+
+Your points are kilometres on a kayak trip down the Vistula, from Kraków all the way to the Baltic. Along the way you pass Sandomierz, Kazimierz Dolny, Warsaw, Płock and Toruń, while golden hour turns into sunset and then dusk, with fireflies over the Baltic at the end.
+
+<p><a href="https://wmainstream.pl"><img src="https://img.shields.io/badge/%E2%96%B6%20play%20today's-wmainstream.pl-e98b3a?style=for-the-badge&labelColor=0c1932" alt="Play today's quiz at wmainstream.pl"></a></p>
+
+<sub>Vanilla JavaScript + esbuild · everything drawn in code on a canvas, with my own pixel font · sound synthesized in Web Audio · Cloudflare Workers + D1</sub>
 
 <br>
 
