@@ -12,7 +12,7 @@
 I make small games and tools that run themselves, from Poland.
 
 - **Building** [Waggle](https://waggle.quest), a daily geography puzzle with a new one every day
-- **In the hangar:** Skystamp, a cozy flying game made in Unity
+- **In the hangar:** [Skystamp](https://github.com/KubaFracek/skystamp-game), a cozy flying game made in Unity
 - **Side quests:** bots that wake up on a schedule and do the boring work for me
 
 <br>
@@ -38,7 +38,7 @@ I make small games and tools that run themselves, from Poland.
 
 <br>
 
-## <img src="assets/icons/plane.svg" height="28" align="top"> Skystamp <sub><sup>in development</sup></sub>
+## <img src="assets/icons/plane.svg" height="28" align="top"> Skystamp <sub><sup>in development · <a href="https://github.com/KubaFracek/skystamp-game">about the game</a></sup></sub>
 
 <p align="center"><img src="assets/skystamp-hero.png" width="100%" alt="Skystamp: a tiny flight around the whole world, golden hour over Dalmatia"></p>
 
