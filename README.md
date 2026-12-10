@@ -4,20 +4,20 @@
 
 <p align="center">
   <a href="https://waggle.quest"><img src="https://img.shields.io/badge/%E2%96%B6%20play%20today's-waggle.quest-ffc81e?style=for-the-badge&labelColor=0c1932" alt="Play today's Waggle"></a>
-  <a href="https://github.com/KubaFracek/waggle-game"><img src="https://img.shields.io/badge/about-the%20game-8bd1ef?style=for-the-badge&labelColor=0c1932" alt="About Waggle"></a>
+  <a href="https://jakubfrackiewicz.pl"><img src="https://img.shields.io/badge/portfolio-jakubfrackiewicz.pl-8bd1ef?style=for-the-badge&labelColor=0c1932" alt="Portfolio: jakubfrackiewicz.pl"></a>
 </p>
 
-### ❄️ Hi, I'm Jakub
+### <img src="assets/icons/bee.svg" height="22" align="top"> Hi, I'm Jakub
 
-I make small games and tools that run themselves, from Poland 🇵🇱
+I make small games and tools that run themselves, from Poland.
 
-- 🌍 **Building:** [Waggle](https://waggle.quest), a daily geography puzzle with a new one every day
-- ✈️ **In the hangar:** Skystamp, a cozy flying game made in Unity
-- 🤖 **Side quests:** bots that wake up on a schedule and do the boring work for me
+- **Building** [Waggle](https://waggle.quest), a daily geography puzzle with a new one every day
+- **In the hangar:** Skystamp, a cozy flying game made in Unity
+- **Side quests:** bots that wake up on a schedule and do the boring work for me
 
 <br>
 
-## 🌍 Waggle: the daily flight
+## <img src="assets/icons/globe.svg" height="28" align="top"> Waggle: the daily flight
 
 <table>
 <tr>
@@ -26,10 +26,10 @@ I make small games and tools that run themselves, from Poland 🇵🇱
 </td>
 <td>
 <p><b>Draw one straight flight. Cross as many countries as you can.</b></p>
-<p>Every day there are 7 rounds and each one asks something new: countries <i>in NATO</i>, countries that <i>drive on the left</i>, countries <i>with type G sockets</i>… Your bee flies the line, and every country that matches gets pollinated 🌸</p>
+<p>Every day there are 7 rounds and each one asks something new: countries <i>in NATO</i>, countries that <i>drive on the left</i>, countries <i>with type G sockets</i>… Your bee flies the line, and every country that matches gets pollinated.</p>
 <p>Can you beat the computer's record?</p>
-<p>🗺️ hand-drawn pixel globe<br>❄️ a winter theme with aurora and sleigh music<br>🇬🇧 🇵🇱 two languages<br>📱 installable PWA</p>
-<p><a href="https://waggle.quest"><b>▶ Play at waggle.quest</b></a></p>
+<p>Hand-drawn pixel globe<br>A winter theme with aurora and sleigh music<br>English and Polish<br>Installable as an app</p>
+<p><a href="https://waggle.quest"><b>▶ Play at waggle.quest</b></a> · <a href="https://github.com/KubaFracek/waggle-game">about the game</a></p>
 </td>
 </tr>
 </table>
@@ -38,7 +38,7 @@ I make small games and tools that run themselves, from Poland 🇵🇱
 
 <br>
 
-## ✈️ Skystamp <sub><sup>🚧 in development</sup></sub>
+## <img src="assets/icons/plane.svg" height="28" align="top"> Skystamp <sub><sup>in development</sup></sub>
 
 <p align="center"><img src="assets/skystamp-hero.png" width="100%" alt="Skystamp: a tiny flight around the whole world, golden hour over Dalmatia"></p>
 
@@ -52,16 +52,16 @@ A cozy little plane and the whole planet below it. Fly low over **206 countries*
 
 <br>
 
-## 🤖 Bots that run themselves
+## <img src="assets/icons/bot.svg" height="28" align="top"> Bots that run themselves
 
-| | Bot | What it does |
-|:-:|---|---|
-| 📈 | **Portfolio news** | Reads news for every stock in my portfolio, has Gemini summarize what matters and drops it into Google Sheets or my inbox. |
-| 👟 | **Restock alert** | Watches a shop for my size to come back in stock and emails me the moment it does. |
+| Bot | What it does |
+|---|---|
+| **Portfolio news** | Reads news for every stock in my portfolio, has Gemini summarize what matters and drops it into Google Sheets or my inbox. |
+| **Restock alert** | Watches a shop for my size to come back in stock and emails me the moment it does. |
 
 <br>
 
-## 🧰 Toolbox
+## <img src="assets/icons/toolbox.svg" height="28" align="top"> Toolbox
 
 <p>
   <img src="https://img.shields.io/badge/JavaScript-ffc81e?style=flat-square&logo=javascript&logoColor=0c1932" alt="JavaScript">
@@ -79,7 +79,7 @@ A cozy little plane and the whole planet below it. Fly low over **206 countries*
 <br>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/KubaFracek/KubaFracek/output/bee-trail.svg" width="100%" alt="A bee eating my contribution graph">
+  <img src="https://raw.githubusercontent.com/KubaFracek/KubaFracek/output/bee-trail.svg" width="100%" alt="A pixel bee flying over my contribution graph, every active day blooms into a flower">
 </p>
 
-<p align="center"><sub>🐝 the bee above eats my contribution graph every night</sub></p>
+<p align="center"><sub>The bee visits every day I committed something and leaves a flower. It is redrawn every night.</sub></p>

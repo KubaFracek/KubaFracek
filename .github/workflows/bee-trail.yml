@@ -1,4 +1,5 @@
-# Draws the contribution graph being eaten (Waggle winter colours) into the "output" branch.
+# A pixel bee flies over the contribution graph and every active day blooms into a flower.
+# Draws bee-trail.svg into the "output" branch (the profile README shows it from there).
 name: bee trail
 
 on:
@@ -16,11 +17,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/bee-trail.svg?color_snake=#ffc81e&color_dots=#183857,#346891,#69b3dc,#c3e3f4,#ffc81e&color_dot_border=#0c1932
+      - uses: actions/checkout@v4
+
+      - name: Draw the bee garden
+        run: python3 .github/scripts/bee_garden.py dist/bee-trail.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
