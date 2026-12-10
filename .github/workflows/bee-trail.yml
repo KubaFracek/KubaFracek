@@ -1,0 +1,30 @@
+# Draws the contribution graph being eaten (Waggle winter colours) into the "output" branch.
+name: bee trail
+
+on:
+  schedule:
+    - cron: "17 2 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/bee-trail.svg?color_snake=#ffc81e&color_dots=#183857,#346891,#69b3dc,#c3e3f4,#ffc81e&color_dot_border=#0c1932
+
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
