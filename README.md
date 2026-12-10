@@ -20,22 +20,15 @@ I make small games and tools that run themselves, from Poland.
 
 ## <img src="assets/icons/globe.svg" height="28" align="top"> Waggle: the daily flight
 
-<table>
-<tr>
-<td width="55%">
-  <a href="https://waggle.quest"><img src="assets/waggle-flight.gif" alt="A Waggle round: one straight flight across Europe through NATO countries"></a>
-</td>
-<td>
-<p><b>Draw one straight flight. Cross as many countries as you can.</b></p>
-<p>Every day there are 7 rounds and each one asks something new: countries <i>in NATO</i>, countries that <i>drive on the left</i>, countries <i>with type G sockets</i>… Your bee flies the line, and every country that matches gets pollinated.</p>
-<p>Can you beat the computer's record?</p>
-<p>Hand-drawn pixel globe<br>A winter theme with aurora and sleigh music<br>English and Polish<br>Installable as an app</p>
-<p><a href="https://waggle.quest"><b>▶ Play at waggle.quest</b></a> · <a href="https://github.com/KubaFracek/waggle-game">about the game</a></p>
-</td>
-</tr>
-</table>
+<p align="center"><a href="https://waggle.quest"><img src="assets/waggle-flight.gif" width="100%" alt="A Waggle round: one straight flight across Europe through NATO countries"></a></p>
 
-<sub>Vanilla JavaScript + WebGL, no framework · Cloudflare Pages + D1 · Playwright tests</sub>
+**Draw one straight flight. Cross as many countries as you can.** Every day there are 7 rounds and each one asks something new: countries *in NATO*, countries that *drive on the left*, countries *with type G sockets*… Your bee flies the line, and every country that matches gets pollinated. Can you beat the computer's record?
+
+Hand-drawn pixel globe · a winter theme with aurora and sleigh music · English and Polish · installable as an app
+
+<p><a href="https://waggle.quest"><img src="https://img.shields.io/badge/%E2%96%B6%20play%20today's-waggle.quest-ffc81e?style=for-the-badge&labelColor=0c1932" alt="Play today's Waggle at waggle.quest"></a></p>
+
+<sub>Vanilla JavaScript + WebGL, no framework · Cloudflare Pages + D1 · Playwright tests · <a href="https://github.com/KubaFracek/waggle-game">about the game</a></sub>
 
 <br>
 
