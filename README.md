@@ -11,7 +11,7 @@
 
 I make small games and tools that run themselves, from Poland.
 
-- **Building** [Waggle](https://waggle.quest), a daily geography puzzle with a new one every day
+- **Building:** [Waggle](https://waggle.quest), a daily geography puzzle with a new one every day
 - **In the hangar:** [Skystamp](https://github.com/KubaFracek/skystamp-game), a cozy flying game made in Unity
 - **Side quests:** bots that wake up on a schedule and do the boring work for me
 
