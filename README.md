@@ -63,7 +63,7 @@ Your points are kilometres on a kayak trip down the Vistula, from Kraków all th
 
 <p><a href="https://wmainstream.pl"><img src="https://img.shields.io/badge/%E2%96%B6%20play%20today's-wmainstream.pl-e98b3a?style=for-the-badge&labelColor=0c1932" alt="Play today's quiz at wmainstream.pl"></a></p>
 
-<sub>Vanilla JavaScript + esbuild · everything drawn in code on a canvas, with my own pixel font · sound synthesized in Web Audio · Cloudflare Workers + D1</sub>
+<sub>Vanilla JavaScript + esbuild · everything drawn in code on a canvas, with my own pixel font · sound synthesized in Web Audio · Cloudflare Workers + D1 · <a href="https://github.com/KubaFracek/wmainstream-game">about the game</a></sub>
 
 <br>
 
