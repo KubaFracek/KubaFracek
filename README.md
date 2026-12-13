@@ -9,11 +9,12 @@
 
 ### <img src="assets/icons/bee.svg" height="22" align="top"> Hi, I'm Jakub
 
-I make small games and tools that run themselves, from Poland.
+I’m a developer from Poland. I build small games, automate everyday tasks and use Python to study ancient writing systems.
 
 - **Building:** [Waggle](https://waggle.quest), a daily geography puzzle with a new one every day
 - **In the hangar:** [Skystamp](https://github.com/KubaFracek/skystamp-game), a cozy flying game made in Unity
 - **Also live:** [Celuj w mainstream](https://wmainstream.pl), a daily Polish quiz where the majority wins
+- **Research:** [Ancient Scripts](https://github.com/KubaFracek/ancient-scripts-decipherment-lab), four projects on patterns in inscriptions
 - **Side quests:** bots that wake up on a schedule and do the boring work for me
 
 <br>
@@ -57,6 +58,14 @@ Your points are kilometres on a kayak trip down the Vistula, from Kraków all th
 <p><a href="https://wmainstream.pl"><img src="https://img.shields.io/badge/%E2%96%B6%20play%20today's-wmainstream.pl-e98b3a?style=for-the-badge&labelColor=0c1932" alt="Play today's quiz at wmainstream.pl"></a></p>
 
 <sub>Vanilla JavaScript + esbuild · everything drawn in code on a canvas, with my own pixel font · sound synthesized in Web Audio · Cloudflare Workers + D1 · <a href="https://github.com/KubaFracek/wmainstream-game">about the game</a></sub>
+
+<br>
+
+## Ancient Scripts
+
+How much can you learn from a text you can’t read? On a bronze tablet from Byblos, the pattern of signs changes between lines 30 and 31. I use Python to test whether a break like that could arise by chance.
+
+[**Explore the four scripts**](https://github.com/KubaFracek/ancient-scripts-decipherment-lab) · [Compare the glyphs](https://github.com/KubaFracek/ancient-scripts-decipherment-lab/blob/main/assets/master_four_scripts_atlas.png) · [See the Byblos experiment](https://github.com/KubaFracek/byblos-decipherment-lab/tree/main/experiments/exp02_structural_full_corpus)
 
 <br>
 
