@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/KubaFracek/ancient-scripts-decipherment-lab"><img src="assets/banner-epigraphy.png" width="100%" alt="Jakub Frąckiewicz — Computational Epigraphy & Ancient Scripts Decipherment Lab"></a>
+  <a href="https://waggle.quest"><img src="assets/banner.svg" width="100%" alt="Jakub Frąckiewicz: games, bots and tiny worlds"></a>
 </p>
 
 <p align="center">
@@ -9,13 +9,29 @@
   <a href="https://jakubfrackiewicz.pl"><img src="https://img.shields.io/badge/portfolio-jakubfrackiewicz.pl-63d2d6?style=for-the-badge&labelColor=0b1528" alt="Portfolio: jakubfrackiewicz.pl"></a>
 </p>
 
-### Hi, I'm Jakub Frąckiewicz
+### <img src="assets/icons/bee.svg" height="22" align="top"> Hi, I'm Jakub
 
-I’m an independent researcher and developer from Poland. I use **Python, blind statistical testing, and historical chronicles** to investigate undeciphered ancient writing systems — and on the side I build daily geography games, cozy indie worlds, and self-running bots.
+I’m a developer from Poland. I build small games, automate everyday tasks and use Python to study ancient writing systems.
 
-- **Flagship Research:** [Ancient Scripts Decipherment Lab](https://github.com/KubaFracek/ancient-scripts-decipherment-lab) — computational epigraphy across **4 ancient scripts** (Khitan Small Script, Minoan Linear A, Byblos & Rongorongo)
-- **Latest Milestone:** [Khitan Small Script Lab](https://github.com/KubaFracek/khitan-small-script-decipherment-lab) — **19 Liao/Jin inscriptions (13,252 blocks)**, **70.4%** strict-blind semantic reading, and **4 facsimile-verified phonological revisions** to Róna-Tas (2026)
-- **Daily Games:** [Waggle](https://waggle.quest) (daily geography puzzle) · [Celuj w mainstream](https://wmainstream.pl) (daily Polish quiz) · [Skystamp](https://github.com/KubaFracek/skystamp-game) (cozy Unity flight game)
+- **Building:** [Waggle](https://waggle.quest), a daily geography puzzle with a new one every day
+- **In the hangar:** [Skystamp](https://github.com/KubaFracek/skystamp-game), a cozy flying game made in Unity
+- **Also live:** [Celuj w mainstream](https://wmainstream.pl), a daily Polish quiz where the majority wins
+- **Research:** [Ancient Scripts](https://github.com/KubaFracek/ancient-scripts-decipherment-lab), four projects on patterns in inscriptions
+- **Side quests:** bots that wake up on a schedule and do the boring work for me
+
+<br>
+
+## <img src="assets/icons/globe.svg" height="28" align="top"> Waggle: the daily flight
+
+<p align="center"><a href="https://waggle.quest"><img src="assets/waggle-flight.gif" width="100%" alt="A Waggle round: one straight flight across Europe through NATO countries"></a></p>
+
+**Draw one straight flight. Cross as many countries as you can.** Every day there are 7 rounds and each one asks something new: countries *in NATO*, countries that *drive on the left*, countries *with type G sockets*… Your bee flies the line, and every country that matches gets pollinated. Can you beat the computer's record?
+
+Hand-drawn pixel globe · a winter theme with aurora and sleigh music · English and Polish · installable as an app
+
+<p><a href="https://waggle.quest"><img src="https://img.shields.io/badge/%E2%96%B6%20play%20today's-waggle.quest-ffc81e?style=for-the-badge&labelColor=0c1932" alt="Play today's Waggle at waggle.quest"></a></p>
+
+<sub>Vanilla JavaScript + WebGL, no framework · Cloudflare Pages + D1 · Playwright tests · <a href="https://github.com/KubaFracek/waggle-game">about the game</a></sub>
 
 <br>
 
@@ -41,20 +57,6 @@ I’m an independent researcher and developer from Poland. I use **Python, blind
   <a href="https://github.com/KubaFracek/ancient-scripts-decipherment-lab/blob/main/assets/master_four_scripts_atlas.png"><strong>Compare All 4 Scripts (Plate 0 Atlas)</strong></a> ·
   <a href="https://github.com/KubaFracek/khitan-small-script-decipherment-lab/blob/main/REPORT_FINAL_CEILING_EXP22_26.md"><strong>Khitan Final Monograph (EXP00–26)</strong></a>
 </p>
-
-<br>
-
-## <img src="assets/icons/globe.svg" height="28" align="top"> Waggle: the daily flight
-
-<p align="center"><a href="https://waggle.quest"><img src="assets/waggle-flight.gif" width="100%" alt="A Waggle round: one straight flight across Europe through NATO countries"></a></p>
-
-**Draw one straight flight. Cross as many countries as you can.** Every day there are 7 rounds and each one asks something new: countries *in NATO*, countries that *drive on the left*, countries *with type G sockets*… Your bee flies the line, and every country that matches gets pollinated. Can you beat the computer's record?
-
-Hand-drawn pixel globe · a winter theme with aurora and sleigh music · English and Polish · installable as an app
-
-<p><a href="https://waggle.quest"><img src="https://img.shields.io/badge/%E2%96%B6%20play%20today's-waggle.quest-ffc81e?style=for-the-badge&labelColor=0c1932" alt="Play today's Waggle at waggle.quest"></a></p>
-
-<sub>Vanilla JavaScript + WebGL, no framework · Cloudflare Pages + D1 · Playwright tests · <a href="https://github.com/KubaFracek/waggle-game">about the game</a></sub>
 
 <br>
 
@@ -98,11 +100,12 @@ Your points are kilometres on a kayak trip down the Vistula, from Kraków all th
 ## <img src="assets/icons/toolbox.svg" height="28" align="top"> Toolbox
 
 <p>
-  <img src="https://img.shields.io/badge/Python-183857?style=flat-square&logo=python&logoColor=ffc81e" alt="Python">
   <img src="https://img.shields.io/badge/JavaScript-ffc81e?style=flat-square&logo=javascript&logoColor=0c1932" alt="JavaScript">
   <img src="https://img.shields.io/badge/TypeScript-346891?style=flat-square&logo=typescript&logoColor=f7fdff" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Python-183857?style=flat-square&logo=python&logoColor=ffc81e" alt="Python">
   <img src="https://img.shields.io/badge/C%23-346891?style=flat-square&logo=dotnet&logoColor=f7fdff" alt="C#">
   <img src="https://img.shields.io/badge/Unity-0c1932?style=flat-square&logo=unity&logoColor=f7fdff" alt="Unity">
+  <img src="https://img.shields.io/badge/Roblox%20Luau-e85c76?style=flat-square&logo=roblox&logoColor=f7fdff" alt="Roblox Luau">
   <img src="https://img.shields.io/badge/Blender-d98a00?style=flat-square&logo=blender&logoColor=0c1932" alt="Blender">
   <img src="https://img.shields.io/badge/WebGL-183857?style=flat-square&logo=webgl&logoColor=c3e3f4" alt="WebGL">
   <img src="https://img.shields.io/badge/Cloudflare-ffc81e?style=flat-square&logo=cloudflare&logoColor=0c1932" alt="Cloudflare">
