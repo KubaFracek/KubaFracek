@@ -3,8 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/KubaFracek/ancient-scripts-decipherment-lab"><img src="https://img.shields.io/badge/Ancient_Scripts_Lab-4_Writing_Systems-c8a24a?style=for-the-badge&labelColor=0b1528" alt="Ancient Scripts Decipherment Lab"></a>
-  <a href="https://github.com/KubaFracek/khitan-small-script-decipherment-lab"><img src="https://img.shields.io/badge/Khitan_Breakthrough-70.4%25_Blind_Reading-1b5e20?style=for-the-badge&labelColor=0b1528" alt="Khitan Small Script Breakthrough"></a>
+  <a href="https://github.com/KubaFracek/ancient-scripts-decipherment-lab"><img src="https://img.shields.io/badge/Ancient_Scripts_Lab-5_Writing_Systems-c8a24a?style=for-the-badge&labelColor=0b1528" alt="Ancient Scripts Decipherment Lab"></a>
   <a href="https://waggle.quest"><img src="https://img.shields.io/badge/%E2%96%B6%20play-waggle.quest-ffc81e?style=for-the-badge&labelColor=0b1528" alt="Play today's Waggle"></a>
   <a href="https://jakubfrackiewicz.pl"><img src="https://img.shields.io/badge/portfolio-jakubfrackiewicz.pl-63d2d6?style=for-the-badge&labelColor=0b1528" alt="Portfolio: jakubfrackiewicz.pl"></a>
 </p>
@@ -16,7 +15,7 @@ I’m a developer from Poland. I build small games, automate everyday tasks and 
 - **Building:** [Waggle](https://waggle.quest), a daily geography puzzle with a new one every day
 - **In the hangar:** [Skystamp](https://github.com/KubaFracek/skystamp-game), a cozy flying game made in Unity
 - **Also live:** [Celuj w mainstream](https://wmainstream.pl), a daily Polish quiz where the majority wins
-- **Research:** [Ancient Scripts](https://github.com/KubaFracek/ancient-scripts-decipherment-lab), four projects on patterns in inscriptions
+- **Research:** [Ancient Scripts](https://github.com/KubaFracek/ancient-scripts-decipherment-lab), five labs exploring patterns in inscriptions
 - **Side quests:** bots that wake up on a schedule and do the boring work for me
 
 <br>
@@ -37,26 +36,13 @@ Hand-drawn pixel globe · a winter theme with aurora and sleigh music · English
 
 ## Ancient Scripts Decipherment Lab
 
-**How much can you learn from an ancient stone inscription you can’t read yet?** Instead of guessing phonetic values, these four open-source Python laboratories measure hidden grammar, vowel harmony, suffix patterns, and historical parallels — validating every claim blindly on unseen inscriptions against unrelated-language negative controls (**Basque** & **Finnish**).
+[![Ancient Scripts, five writing systems](assets/collection.png)](https://github.com/KubaFracek/ancient-scripts-decipherment-lab)
 
-<p align="center">
-  <a href="https://github.com/KubaFracek/ancient-scripts-decipherment-lab">
-    <img src="assets/ancient-scripts-showcase.png" width="100%" alt="How to decode dead writing systems with Python: 3-step pipeline, live decoded Khitan Small Script blocks, and authentic glyphs of Khitan, Linear A, Byblos, and Rongorongo">
-  </a>
-</p>
+I use Python to compare inscriptions. On Crete, I check whether the amounts on a tablet add up. On Rapa Nui, I line up two versions of the same passage to see which signs change.
 
-| Ancient Script | Region & Era | Key Verified Result | Explore |
-| :--- | :--- | :--- | :--- |
-| **[Khitan Small Script](https://github.com/KubaFracek/khitan-small-script-decipherment-lab)** | Liao & Jin Empires (925–1234 CE) | **19 inscriptions (13,252 blocks)** · **99.0%** sign readability · **70.4%** strict-blind semantic reading · blind `/ö,ü/` split (`4.36×` MI) · **4 facsimile-verified revisions** to Róna-Tas (2026) | [Lab](https://github.com/KubaFracek/khitan-small-script-decipherment-lab) · [Technical Note](https://github.com/KubaFracek/khitan-small-script-decipherment-lab/blob/main/docs/technical_notes/TECHNICAL_NOTE_RONA_TAS_2026.md) · [Visual Plate](https://github.com/KubaFracek/khitan-small-script-decipherment-lab/blob/main/assets/khitan_plate7_conflict_epigraphic_audit.png) |
-| **[Minoan Linear A](https://github.com/KubaFracek/linear-a-decipherment-lab)** | Bronze Age Crete (~1800–1450 BCE) | **1,884 inscriptions (59 sites)** · **91.2%** Linear B sign transfer confirmed · **27/27 (100%)** blind ritual libation syntax order · exact `KU-RO` sums | [Lab](https://github.com/KubaFracek/linear-a-decipherment-lab) · [Report](https://github.com/KubaFracek/linear-a-decipherment-lab/blob/main/REPORT.md) · [Glyphs](https://github.com/KubaFracek/linear-a-decipherment-lab/blob/main/assets/lineara_glyph_atlas_discoveries.png) |
-| **[Byblos Script](https://github.com/KubaFracek/byblos-decipherment-lab)** | Bronze Age Lebanon (~1800–1500 BCE) | **43 artifacts (1,196 signs)** · proved ~100-sign CV syllabary (not an abjad) · Bronze Tablet `d` structural break at lines 30\|31 (`p = 0.0006`) | [Lab](https://github.com/KubaFracek/byblos-decipherment-lab) · [Report](https://github.com/KubaFracek/byblos-decipherment-lab/blob/main/REPORT.md) · [Plates](https://github.com/KubaFracek/byblos-decipherment-lab/blob/main/assets/byblos_script_primer_plates.png) |
-| **[Rongorongo](https://github.com/KubaFracek/rongorongo-decipherment-lab)** | Rapa Nui / Easter Island | Parallel passage alternations on Tablets H & P · **Two-Condition Theorem** separating logograms & syllables · lunar calendar & triad structure | [Lab](https://github.com/KubaFracek/rongorongo-decipherment-lab) · [Report](https://github.com/KubaFracek/rongorongo-decipherment-lab/blob/main/REPORT.md) · [Glyphs](https://github.com/KubaFracek/rongorongo-decipherment-lab/blob/main/assets/rongorongo_glyph_atlas_discoveries.png) |
+**[Explore the collection](https://github.com/KubaFracek/ancient-scripts-decipherment-lab)** · [Visual atlas](https://github.com/KubaFracek/ancient-scripts-decipherment-lab#visual-atlas) · [Khitan editions](https://github.com/KubaFracek/khitan-small-script-decipherment-lab#editions)
 
-<p align="center">
-  <a href="https://github.com/KubaFracek/ancient-scripts-decipherment-lab"><strong>Master Research Hub</strong></a> ·
-  <a href="https://github.com/KubaFracek/ancient-scripts-decipherment-lab/blob/main/assets/master_four_scripts_atlas.png"><strong>Compare All 4 Scripts (Plate 0 Atlas)</strong></a> ·
-  <a href="https://github.com/KubaFracek/khitan-small-script-decipherment-lab/blob/main/REPORT_FINAL_CEILING_EXP22_26.md"><strong>Khitan Final Monograph (EXP00–26)</strong></a>
-</p>
+[Byblos](https://github.com/KubaFracek/byblos-decipherment-lab) · [Khitan Small Script](https://github.com/KubaFracek/khitan-small-script-decipherment-lab) · [Linear A](https://github.com/KubaFracek/linear-a-decipherment-lab) · [Meroitic](https://github.com/KubaFracek/meroitic-decipherment-lab) · [Rongorongo](https://github.com/KubaFracek/rongorongo-decipherment-lab)
 
 <br>
 
