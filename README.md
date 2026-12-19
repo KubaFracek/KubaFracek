@@ -11,11 +11,10 @@
 
 ### <img src="assets/icons/bee.svg" height="22" alt="" align="top"> Hi, I'm Jakub
 
-I’m a developer from Poland. I build small games, write bots and study old letters and inscriptions.
+I’m a developer from Poland. I made [Waggle](https://waggle.quest), a daily geography puzzle where you draw a flight path for a bee. I also write Python tools to study old letters and inscriptions.
 
-- [Waggle](https://waggle.quest) gives you seven geography puzzles a day. [Skystamp](https://github.com/KubaFracek/skystamp-game) is the flying game I’m building in Unity.
-- [Historical Ciphers](https://github.com/KubaFracek/historical-cipher-decipherment-lab#letters) follows letters from Milan, Genoa and the Polish archives.
-- [Ancient Scripts](https://github.com/KubaFracek/ancient-scripts-decipherment-lab) brings together five studies of inscriptions, from Byblos to Rapa Nui.
+- [Historical Ciphers](https://github.com/KubaFracek/historical-cipher-decipherment-lab#letters) · Browse letters from the Sforza court to the Polish archives.
+- [Ancient Scripts](https://github.com/KubaFracek/ancient-scripts-decipherment-lab) · Compare five writing systems, from Byblos to Rapa Nui.
 
 <br>
 
@@ -35,7 +34,7 @@ Hand-drawn pixel globe · a winter theme with aurora and sleigh music · English
 
 <br>
 
-## Historical Ciphers
+## <img src="assets/icons/letter.svg" height="28" alt="" align="top"> Historical Ciphers
 
 [![A sealed letter over a moonlit city](assets/letters.png)](https://github.com/KubaFracek/historical-cipher-decipherment-lab#letters)
 
@@ -47,7 +46,7 @@ What did a spy in Bologna report in 1471? The [letter](https://github.com/KubaFr
 
 <a id="ancient-scripts-decipherment-lab"></a>
 
-## Ancient Scripts
+## <img src="assets/icons/temple.svg" height="28" alt="" align="top"> Ancient Scripts
 
 [![Ancient Scripts, five writing systems](assets/collection.png)](https://github.com/KubaFracek/ancient-scripts-decipherment-lab)
 
@@ -56,20 +55,6 @@ I use Python to compare inscriptions. On Crete, I check whether the amounts on a
 **[Explore the collection](https://github.com/KubaFracek/ancient-scripts-decipherment-lab)** · [Visual atlas](https://github.com/KubaFracek/ancient-scripts-decipherment-lab#visual-atlas) · [Khitan editions](https://github.com/KubaFracek/khitan-small-script-decipherment-lab#editions)
 
 [Byblos](https://github.com/KubaFracek/byblos-decipherment-lab) · [Khitan Small Script](https://github.com/KubaFracek/khitan-small-script-decipherment-lab) · [Linear A](https://github.com/KubaFracek/linear-a-decipherment-lab) · [Meroitic](https://github.com/KubaFracek/meroitic-decipherment-lab) · [Rongorongo](https://github.com/KubaFracek/rongorongo-decipherment-lab)
-
-<br>
-
-## <img src="assets/icons/plane.svg" height="28" alt="" align="top"> Skystamp <sub><sup>in development · <a href="https://github.com/KubaFracek/skystamp-game">about the game</a></sup></sub>
-
-<p align="center"><img src="assets/skystamp-hero.png" width="100%" alt="Skystamp: a tiny flight around the whole world, golden hour over Dalmatia"></p>
-
-A cozy little plane and the whole planet below it. Fly low over **206 countries** to collect passport stamps, drift past wonders, whales and city lights, and take photos for your travel journal. No timers and no scores, just the joy of looking at the world.
-
-<p align="center"><img src="assets/skystamp-gallery.png" width="100%" alt="Golden hour in Tuscany, sunset over Rapa Nui, dusk in the Serengeti, northern lights over Lofoten, balloons over Cappadocia, Istanbul at night"></p>
-
-<p align="center"><img src="assets/skystamp-passport.png" width="100%" alt="The passport: your trail on the globe, country stamps and awards"></p>
-
-<sub>Unity 2022.3 · C# · a day and night cycle with weather and auroras · terrain from real map data (Natural Earth, GEBCO) · models built with Blender scripts</sub>
 
 <br>
 
