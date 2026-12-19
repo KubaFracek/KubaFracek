@@ -3,28 +3,29 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/KubaFracek/ancient-scripts-decipherment-lab"><img src="https://img.shields.io/badge/Ancient_Scripts_Lab-5_Writing_Systems-c8a24a?style=for-the-badge&labelColor=0b1528" alt="Ancient Scripts Decipherment Lab"></a>
-  <a href="https://waggle.quest"><img src="https://img.shields.io/badge/%E2%96%B6%20play-waggle.quest-ffc81e?style=for-the-badge&labelColor=0b1528" alt="Play today's Waggle"></a>
-  <a href="https://jakubfrackiewicz.pl"><img src="https://img.shields.io/badge/portfolio-jakubfrackiewicz.pl-63d2d6?style=for-the-badge&labelColor=0b1528" alt="Portfolio: jakubfrackiewicz.pl"></a>
+  <a href="https://github.com/KubaFracek/historical-cipher-decipherment-lab"><img src="assets/nav-letters.png" width="184" alt="Historical Ciphers"></a>
+  <a href="https://github.com/KubaFracek/ancient-scripts-decipherment-lab"><img src="assets/nav-scripts.png" width="184" alt="Ancient Scripts"></a>
+  <a href="https://waggle.quest"><img src="assets/nav-play.png" width="184" alt="Play Waggle"></a>
+  <a href="https://jakubfrackiewicz.pl"><img src="assets/nav-portfolio.png" width="184" alt="Portfolio"></a>
 </p>
 
-### <img src="assets/icons/bee.svg" height="22" align="top"> Hi, I'm Jakub
+### <img src="assets/icons/bee.svg" height="22" alt="" align="top"> Hi, I'm Jakub
 
-I’m a developer from Poland. I build small games, automate everyday tasks and use Python to study ancient writing systems.
+I’m a developer from Poland. I build small games, write bots and study old letters and inscriptions.
 
-- **Building:** [Waggle](https://waggle.quest), a daily geography puzzle with a new one every day
-- **In the hangar:** [Skystamp](https://github.com/KubaFracek/skystamp-game), a cozy flying game made in Unity
-- **Also live:** [Celuj w mainstream](https://wmainstream.pl), a daily Polish quiz where the majority wins
-- **Research:** [Ancient Scripts](https://github.com/KubaFracek/ancient-scripts-decipherment-lab), five labs exploring patterns in inscriptions
-- **Side quests:** bots that wake up on a schedule and do the boring work for me
+- [Waggle](https://waggle.quest) gives you seven geography puzzles a day. [Skystamp](https://github.com/KubaFracek/skystamp-game) is the flying game I’m building in Unity.
+- [Historical Ciphers](https://github.com/KubaFracek/historical-cipher-decipherment-lab#letters) follows letters from Milan, Genoa and the Polish archives.
+- [Ancient Scripts](https://github.com/KubaFracek/ancient-scripts-decipherment-lab) brings together five studies of inscriptions, from Byblos to Rapa Nui.
 
 <br>
 
-## <img src="assets/icons/globe.svg" height="28" align="top"> Waggle: the daily flight
+<a id="waggle-the-daily-flight"></a>
+
+## <img src="assets/icons/globe.svg" height="28" alt="" align="top"> Waggle
 
 <p align="center"><a href="https://waggle.quest"><img src="assets/waggle-flight.gif" width="100%" alt="A Waggle round: one straight flight across Europe through NATO countries"></a></p>
 
-**Draw one straight flight. Cross as many countries as you can.** Every day there are 7 rounds and each one asks something new: countries *in NATO*, countries that *drive on the left*, countries *with type G sockets*… Your bee flies the line, and every country that matches gets pollinated. Can you beat the computer's record?
+**How many countries can you cross in one straight flight?** Each round gives your bee a different rule. One day you might need countries that drive on the left or use type G sockets. Draw a route and see if you can beat the computer.
 
 Hand-drawn pixel globe · a winter theme with aurora and sleigh music · English and Polish · installable as an app
 
@@ -34,7 +35,19 @@ Hand-drawn pixel globe · a winter theme with aurora and sleigh music · English
 
 <br>
 
-## Ancient Scripts Decipherment Lab
+## Historical Ciphers
+
+[![A sealed letter over a moonlit city](assets/letters.png)](https://github.com/KubaFracek/historical-cipher-decipherment-lab#letters)
+
+What did a spy in Bologna report in 1471? The [letter](https://github.com/KubaFracek/historical-cipher-decipherment-lab/blob/main/docs/sforza_r5528.md) sits alongside dispatches from Genoa and [Teodor Wessel’s correspondence](https://github.com/KubaFracek/historical-cipher-decipherment-lab/blob/main/docs/wessel_1771.md) three centuries later.
+
+**[Browse the letters](https://github.com/KubaFracek/historical-cipher-decipherment-lab#letters)** · [Research report](https://github.com/KubaFracek/historical-cipher-decipherment-lab/blob/main/REPORT.md)
+
+<br>
+
+<a id="ancient-scripts-decipherment-lab"></a>
+
+## Ancient Scripts
 
 [![Ancient Scripts, five writing systems](assets/collection.png)](https://github.com/KubaFracek/ancient-scripts-decipherment-lab)
 
@@ -46,7 +59,7 @@ I use Python to compare inscriptions. On Crete, I check whether the amounts on a
 
 <br>
 
-## <img src="assets/icons/plane.svg" height="28" align="top"> Skystamp <sub><sup>in development · <a href="https://github.com/KubaFracek/skystamp-game">about the game</a></sup></sub>
+## <img src="assets/icons/plane.svg" height="28" alt="" align="top"> Skystamp <sub><sup>in development · <a href="https://github.com/KubaFracek/skystamp-game">about the game</a></sup></sub>
 
 <p align="center"><img src="assets/skystamp-hero.png" width="100%" alt="Skystamp: a tiny flight around the whole world, golden hour over Dalmatia"></p>
 
@@ -60,21 +73,7 @@ A cozy little plane and the whole planet below it. Fly low over **206 countries*
 
 <br>
 
-## <img src="assets/icons/kayak.svg" height="28" align="top"> Celuj w mainstream
-
-<p align="center"><a href="https://wmainstream.pl"><img src="assets/wmainstream.gif" width="100%" alt="Celuj w mainstream: kayaks on the Vistula in Warsaw at golden hour"></a></p>
-
-**A daily quiz in Polish where the most popular answer wins.** There are 8 questions a day, the same for everyone, with 20 seconds each. You don't score for the right answer: you score for the one most people gave.
-
-Your points are kilometres on a kayak trip down the Vistula, from Kraków all the way to the Baltic. Along the way you pass Sandomierz, Kazimierz Dolny, Warsaw, Płock and Toruń, while golden hour turns into sunset and then dusk, with fireflies over the Baltic at the end.
-
-<p><a href="https://wmainstream.pl"><img src="https://img.shields.io/badge/%E2%96%B6%20play%20today's-wmainstream.pl-e98b3a?style=for-the-badge&labelColor=0c1932" alt="Play today's quiz at wmainstream.pl"></a></p>
-
-<sub>Vanilla JavaScript + esbuild · everything drawn in code on a canvas, with my own pixel font · sound synthesized in Web Audio · Cloudflare Workers + D1 · <a href="https://github.com/KubaFracek/wmainstream-game">about the game</a></sub>
-
-<br>
-
-## <img src="assets/icons/bot.svg" height="28" align="top"> Bots that run themselves
+## <img src="assets/icons/bot.svg" height="28" alt="" align="top"> Bots that run themselves
 
 | Bot | What it does |
 |---|---|
@@ -83,7 +82,7 @@ Your points are kilometres on a kayak trip down the Vistula, from Kraków all th
 
 <br>
 
-## <img src="assets/icons/toolbox.svg" height="28" align="top"> Toolbox
+## <img src="assets/icons/toolbox.svg" height="28" alt="" align="top"> Toolbox
 
 <p>
   <img src="https://img.shields.io/badge/JavaScript-ffc81e?style=flat-square&logo=javascript&logoColor=0c1932" alt="JavaScript">
